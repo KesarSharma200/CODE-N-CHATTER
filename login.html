@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | CodeNChatter</title>
+  <!-- Common styles -->
+  <link rel="stylesheet" href="/frontend/Styles/styles.css">
+  <!-- Login specific styles -->
+  <link rel="stylesheet" href="/frontend/Styles/login.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar container">
+      <div class="logo-nav"><img src="/frontend/assest/logo.png" alt="">
+      <h1 class="logo">CodeNChatter 🚀</h1></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="timer.html">Timer</a></li>
+        <li><a href="compiler.html">Compiler</a></li>
+        <li><a href="doubt.html">Doubts</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="login-card">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required>
+
+        <button type="submit" class="btn">Login</button>
+        <p class="muted">Don’t have an account? <a href="signup.html">Sign up</a></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 CodeNChatter | Made with ❤️ for learners</p>
+  </footer>
+
+  <!-- Firebase Login JS -->
+  <script type="module" src="/frontend/js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Doubts — chatNchatter</title>
+  <link rel="stylesheet" href="/frontend/Styles//doubt.css">
+  <link rel="stylesheet" href="/frontend/Styles/logout.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Doubt Board</h1>
+    <nav>
+      <a href="chat.html">Chat</a>
+      <a href="timer.html">Timer</a>
+      <a href="compiler.html">Compiler</a>
+      <a href="doubt.html">doubt</a>  
+      <a href="login.html">login</a> 
+      <a href="signup.html">signup</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card doubt-card">
+      <form id="doubt-form">
+        <input id="doubt-title" placeholder="Short title (ex: Why is my loop infinite?)" required />
+        <textarea id="doubt-body" placeholder="Explain your issue (code, errors)..." required></textarea>
+        <button class="btn" type="submit">Post Doubt</button>
+      </form>
+
+      <hr />
+      <div id="doubts-list"></div>
+    </section>
+  </main>
+
+  <script src="js/firebase-config.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+  <script src="js/doubt.js"></script>
+</body>
+</html>

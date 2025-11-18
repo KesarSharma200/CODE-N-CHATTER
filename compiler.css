@@ -1,0 +1,31 @@
+
+/* ==== Compiler Page (compiler.css) ==== */
+
+.compiler-card { display: grid; gap: 10px; }
+
+.lang-row { display: flex; gap: 10px; align-items: center; }
+.lang-row select { max-width: 220px; }
+
+.code-area {
+  width: 100%; min-height: 240px; padding: 12px 14px;
+  border-radius: 12px; border: 1px solid var(--border);
+  background: #061022; color: white;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+  line-height: 1.35;
+}
+
+.code-area.small { min-height: 80px; }
+
+.output {
+  min-height: 140px; padding: 12px 14px; border-radius: 12px;
+  border: 1px solid var(--border); background: #020617; color: var(--text);
+  white-space: pre-wrap; word-wrap: break-word;
+}
+
+/* Status badges (optional) */
+.badge {
+  display: inline-block; padding: 4px 8px; border-radius: 999px;
+  font-size: .78rem; border: 1px solid var(--border); color: var(--muted);
+}
+.badge.ok { color: #10b981; border-color: #10b981; }
+.badge.err { color: #ef4444; border-color: #ef4444; }

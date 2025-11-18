@@ -1,0 +1,41 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Timer — CodeConnect</title>
+  <link rel="stylesheet" href="/frontend/Styles/styles.css">
+  <link rel="stylesheet" href="/frontend/Styles/timer.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Timer</h1>
+    <nav>
+      <a href="chat.html">Chat</a>
+      <a href="timer.html">Timer</a>
+      <a href="compiler.html">Compiler</a>
+      <a href="doubt.html">Doubts</a> 
+      <a href="signup.html">signup</a>
+       <a href="login.html">login</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card timer-card">
+      <h2 id="display">00:25:00</h2>
+
+      <div class="timer-controls">
+        <input id="minutes" type="number" placeholder="minutes" min="1" />
+        <button id="start" class="btn">Start</button>
+        <button id="pause" class="btn">Pause</button>
+        <button id="reset" class="btn">Reset</button>
+      </div>
+
+      <p class="tiny">Use this for Pomodoro or quick challenge timeouts.</p>
+    </section>
+  </main>
+
+  <script src="/frontend/js/timer.js"></script>
+</body>
+</html>

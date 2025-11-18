@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Group Chat — chatNchatter</title>
+  <link rel="stylesheet" href="/frontend/Styles/chat.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>chatNchatter — Chat</h1>
+    <nav>
+      <a href="chat.html">Chat</a>
+      <a href="timer.html">Timer</a>
+      <a href="compiler.html">Compiler</a>
+      <a href="doubt.html">Doubts</a>  
+      <a href="login.html">login</a> 
+       <a href="signup.html">sigup</a>
+      
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="chat-container card">
+      <div id="messages" class="messages"></div>
+
+      <form id="message-form" class="message-form">
+        <input id="msg-input" type="text" placeholder="Type message..." required />
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <div class="auth-row">
+        <button id="auth-btn" class="btn">Sign In (Google)</button>
+        <span id="user-info"></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/firebase-config.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+  <script src="/frontend/js/chat.js"></script>
+</body>
+</html>

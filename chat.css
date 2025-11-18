@@ -1,0 +1,40 @@
+
+/* ==== Chat Page (chat.css) ==== */
+
+/* Container that holds messages & input */
+.chat-container { display: grid; gap: 10px; }
+
+.messages {
+  height: 480px; overflow: auto; padding: 12px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(2,6,23,0.6), rgba(2,6,23,0.9));
+  border: 1px solid var(--border);
+}
+
+/* Individual message bubble */
+.message {
+  margin: 10px 0; display: inline-block; max-width: 80%;
+  background: linear-gradient(90deg, rgba(124,58,237,0.18), rgba(34,211,238,0.12));
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 10px 12px; border-radius: 12px;
+}
+.message .meta { font-size: .78rem; color: var(--muted); margin-bottom: 4px; }
+.message .text { white-space: pre-wrap; word-wrap: break-word; }
+
+/* Align own messages to right if you ever add "own" class */
+.message.own { margin-left: auto; background: rgba(34,211,238,0.18); }
+
+/* Input row */
+.message-form { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+.message-form input[type="text"] { height: 42px; }
+
+.auth-row {
+  display: flex; gap: 10px; align-items: center; justify-content: space-between;
+  border-top: 1px dashed var(--border); padding-top: 8px;
+}
+
+/* Scrollbar styling (webkit) */
+.messages::-webkit-scrollbar { width: 10px; }
+.messages::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.08); border-radius: 10px;
+}

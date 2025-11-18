@@ -1,0 +1,166 @@
+/* 🎨 Doubt Page Styles — chatNchatter */
+
+/* ==== Root Theme ==== */
+:root {
+  --bg: #0d1117;
+  --card: #161b22;
+  --text: #f0f6fc;
+  --accent: #1f6feb;
+  --muted: #8b949e;
+  --border: #30363d;
+}
+
+/* ==== Global ==== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ==== Navbar / Header ==== */
+.topbar {
+  background: var(--card);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 30px;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.topbar h1 {
+  font-size: 1.5rem;
+  color: var(--accent);
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ==== Main Container ==== */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* ==== Card ==== */
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+  border: 1px solid var(--border);
+}
+
+/* ==== Form Styling ==== */
+#doubt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#doubt-form input,
+#doubt-form textarea {
+  background: #0d1117;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 1rem;
+  resize: none;
+  transition: border 0.3s;
+}
+
+#doubt-form input:focus,
+#doubt-form textarea:focus {
+  border: 1px solid var(--accent);
+  outline: none;
+}
+
+/* ==== Post Button ==== */
+.btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #2b82f6;
+}
+
+/* ==== Divider ==== */
+hr {
+  border: 1px solid var(--border);
+  margin: 25px 0;
+}
+
+/* ==== Doubt List ==== */
+#doubts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.doubt-item {
+  background: #0d1117;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.doubt-item h3 {
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+
+.doubt-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 600px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .container {
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+}
